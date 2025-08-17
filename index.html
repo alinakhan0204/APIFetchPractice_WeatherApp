@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+        integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/bootstrap/css/bootstrap.css" />
+    <link rel="stylesheet" href="./css/bootstrap/main.css" />
+</head>
+
+<body>
+    <main class="row d-flex justify-content-center align-items-center bg-img">
+        <section class="col-4 d-flex flex-column card">
+            <article class="d-flex justify-content-center align-items-center">
+                <input type="text" placeholder="Search" class="search-bar"/>
+                <button><i class="fa fa-search" aria-hidden="true"></i></button>
+            </article>
+
+            <article class="weather">
+                <h2 class="city">Weather in Dubai, UAE</h2>
+                <h3 class="temp pt-1">51°C</h3>
+
+                <div class="d-flex align-items-center">
+                    <img src="https://openweathermap.org/img/wn/04n.png" alt="" class="icon" />
+                    <div class="description">Cloudy</div>
+                </div>
+
+                <div class="humidity">Humidity: 60%</div>
+                <div class="wind">Wind speed: 6.2 km/h</div>
+            </article>
+
+    </main>
+    <script src="./app.js"></script>
+    <script src="./config.js"></script>
+</body>
+
+</html>
